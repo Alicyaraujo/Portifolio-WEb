@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.11.35312.102
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AppPortifolio", "AppPortifolio\AppPortifolio.csproj", "{5953F439-F218-4E9D-A02A-71F9270C390B}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AppPortifolio", "AppPortifolio.csproj", "{5953F439-F218-4E9D-A02A-71F9270C390B}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
